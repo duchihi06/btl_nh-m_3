@@ -37,7 +37,7 @@ flowchart TD
 ### A. Bản chất bộ dữ liệu *Metro Interstate Traffic Volume (UCI ID 492)*
 * **Bối cảnh thu thập:** Dữ liệu giao thông thực tế đo theo từng giờ tại **Trạm đếm xe tự động ATR 301** đặt trên cao tốc liên bang **I-94** (hướng đi về phía Tây, nằm giữa Minneapolis và St. Paul, bang Minnesota, Hoa Kỳ — vùng có mùa đông rất lạnh và nhiều băng tuyết), kết hợp với dữ liệu khí tượng từ **OpenWeatherMap** và lịch lễ bang Minnesota.
 * **Quy mô gốc:** **`48.204` dòng × `9` cột** (5 cột số + 3 cột chữ phân loại + 1 cột thời gian).
-
+VV
 ### B. Giải thích chi tiết 3 Ô Code khảo sát chất lượng dữ liệu (Cell 1 → Cell 3)
 
 #### 🔹 Cell 1: Đọc dữ liệu gốc & Kiểm tra giai đoạn thời gian đo (Phát hiện đứt quãng chuỗi giờ)
